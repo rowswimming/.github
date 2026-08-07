@@ -31,13 +31,21 @@ fixable mistake, not a disaster, as long as it's reported quickly.
    happens, and it means the work is visible to everyone else.
 2. **Branch off `main`.** Name it after the issue, e.g. `12-fix-registration-export`.
 3. **Make the change.** Small changes are easier to review and safer to merge than large ones.
-4. **Open a pull request** that says `Closes #12` and explains *why* the change is being made.
+4. **Read the change before it becomes a pull request.** A pull request is a claim that its
+   author stands behind the change, so nobody opens one carrying work the author hasn't
+   actually read. Run `git diff main...` and read it. This is where debug output, stray
+   files, and data or credentials that were never meant to be committed get caught.
+
+   If an **AI coding agent** made the change, the author hasn't seen it yet — so the agent
+   stops here, summarises what changed and why, and waits. The author reviews locally, then
+   opens the pull request or asks the agent to.
+5. **Open a pull request** that says `Closes #12` and explains *why* the change is being made.
    The what is usually visible in the diff; the why usually isn't.
-5. **Review.** Ideally, someone other than the author looks at a change. The more heavily
+6. **Review.** Ideally, someone other than the author looks at a change. The more heavily
    used the thing being changed, the more important that becomes — a tweak to a script one
    person runs is not the same as a change to registration. For a small club, review is as
    much about spreading knowledge as about catching mistakes.
-6. **Merge.** Squash is preferred, so `main` reads as one commit per change.
+7. **Merge.** Squash is preferred, so `main` reads as one commit per change.
 
 Working directly on `main` is discouraged, mostly because it skips the review step and makes
 changes harder to undo.

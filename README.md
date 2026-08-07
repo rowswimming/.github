@@ -27,5 +27,6 @@ they're useful rather than all at once:
 
 - **CODEOWNERS.** Automatic review assignment. Useful once it's clear who owns what.
 - **Shared CI workflows.** Worth doing when two repos want the same pipeline.
-- **Guidance for AI coding agents.** Several of us use them; a shared position on how they
-  should work in these repos deserves its own conversation.
+- **A full guide for AI coding agents.** `CONTRIBUTING.md` carries the one rule that matters
+  most — an agent hands a change back for local review instead of opening the pull request
+  itself. Anything beyond that deserves its own conversation.
