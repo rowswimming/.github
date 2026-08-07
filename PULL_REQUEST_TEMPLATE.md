@@ -1,7 +1,6 @@
 <!-- Keep the title short. Detail goes in the body. -->
 
-Closes #<!-- issue number -->
-
+<!-- If this PR closes an issue, add: Closes #123 -->
 ## What and why
 
 <!-- What changes, and why is it worth doing? The diff shows the what; the why is the part
