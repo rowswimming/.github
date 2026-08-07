@@ -1,0 +1,35 @@
+name: Idea or request
+description: Suggest something new, or a change to how something works
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's the problem?
+      description: >
+        What's painful, slow, or done by hand today? Describing the problem rather than the
+        solution usually leads somewhere better — there's often an easier fix than the one
+        we first think of.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: Your suggestion, if you have one. It's fine to leave this blank.
+    validations:
+      required: false
+  - type: input
+    id: who
+    attributes:
+      label: Who does this affect?
+      description: e.g. officials coordinators, parents, coaches, the registrar.
+    validations:
+      required: false
+  - type: input
+    id: timing
+    attributes:
+      label: Is it time-sensitive?
+      description: e.g. needed before the next meet, before registration opens, no rush.
+    validations:
+      required: false

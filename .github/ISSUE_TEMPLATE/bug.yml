@@ -1,0 +1,41 @@
+name: Something isn't working
+description: Report a bug or unexpected behaviour
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please don't paste real member data — names, emails, registration IDs or exported
+        lists. Describe the problem, or replace the identifying details with made-up ones.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How can it be reproduced?
+      description: The steps someone else would follow to see the same thing. Rough is fine.
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. It shows ... instead of ...
+    validations:
+      required: false
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Roughly when, and whether it has happened before. Helps with logs.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Browser, device, which meet or season, screenshots with personal data removed.
+    validations:
+      required: false
